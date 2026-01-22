@@ -19,5 +19,9 @@
 
     for (let I_i=0; I_i<A_aleatoire.length; I_i++){
         const S_content = changement.innerHTML;
-        changement.innerHTML = A_aleatoire[I_i];
+        changement.innerHTML = A_aleatoire[I_i];   
+        
     }
+    
+
+
