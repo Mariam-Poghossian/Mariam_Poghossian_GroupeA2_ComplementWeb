@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello</title>
+    <link rel="stylesheet" href="Td1.css">
+</head>
+<body>
+    
+    <div role="tablist" aria-label="Navigation des capteurs">
+        <button role="tab" 
+                aria-selected="true" 
+                aria-controls="onglet-temperature" 
+                id="tab-temp"
+                onclick="afficherTemperature()">
+            Température actuelle
+        </button>
+        <button role="tab" 
+                aria-selected="false" 
+                aria-controls="onglet-historique" 
+                id="tab-hist"
+                onclick="afficherHistorique()">
+            Historique
+        </button>
+
+    <section id="valeur">
+        
+
+        <div id="message"></div>
+
+        <p>
+        <!-- <span id="temp"  > bonjour </span> °C -->
+        <data id="temp" value="">bonjour</data> 
+        <abbr title="degrés Celsius">°C</abbr>
+
+        </p>
+
+    </section>
+
+    <section id="historique">
+    <h2>Historique des températures</h2>
+    <div id="liste-temperatures"></div>
+    </section>
+
+
+    <script src="Td1.js">
+
+    </script>
+
+</body>
+</html>

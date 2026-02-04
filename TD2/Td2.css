@@ -1,0 +1,27 @@
+.couleur-bleue{
+    border:2px solid blue;
+    padding: 2px;
+}
+
+.couleur-vert{
+    border:2px solid green;
+    padding: 2px;
+}
+
+.couleur-orange{
+    border:2px solid orange;
+    padding: 2px;
+}
+
+.couleur-rouge{
+    border:2px solid red;
+    padding: 2px;
+}
+
+
+
+#liste-temperatures div {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 5px;
+}
