@@ -61,23 +61,21 @@
         
 
 
-        let divTemp = document.createElement("div");
-        divTemp.textContent = A_aleatoire[I_i] + " °C";
-        
+        let classe = "";
         if (A_aleatoire[I_i]>=-10 && A_aleatoire[I_i]<0){
-            divTemp.classList.add("couleur-bleue");
+            classe = "couleur-bleue";
         }
         else if(A_aleatoire[I_i]>=0 && A_aleatoire[I_i]<20){
-            divTemp.classList.add("couleur-vert");
+            classe = "couleur-vert";
         }
         else if(A_aleatoire[I_i]>=20 && A_aleatoire[I_i]<30){
-            divTemp.classList.add("couleur-orange");
+            classe = "couleur-orange";
         }
         else if(A_aleatoire[I_i]>=30 && A_aleatoire[I_i]<=40){
-            divTemp.classList.add("couleur-rouge");
+            classe = "couleur-rouge";
         }
-        
-        listeTemperatures.appendChild(divTemp);
+
+        listeTemperatures.innerHTML += '<div class="' + classe + '">' + A_aleatoire[I_i] + ' °C</div>';
 
 
 
